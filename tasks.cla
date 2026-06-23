@@ -1,15 +1,15 @@
 #include "shared_vars.h"
 
 // Parâmetros exatos do seu modelo PLECS
-#define KP 34.9f
+#define KP 154.9f
 #define KI 20302.0f
 #define VDC 400.0f
 
 // Coeficientes do Ressonante Ideal (w0 = 2*pi*60, Ts = 1/20000)
 // K1_IDEAL = sin(w0*Ts)/(2*w0)
-#define K1_IDEAL 0.000024999f
+#define K1_IDEAL 0.0000249985f
 // K2_IDEAL = 2*cos(w0*Ts)
-#define K2_IDEAL 1.999644f
+#define K2_IDEAL 1.99964473f
 
 // Memórias do controlador (históricos)
 float e_k1;
